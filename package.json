@@ -1,0 +1,5 @@
+{
+  "name": "phishguard-agent",
+  "private": true,
+  "engines": { "node": "22.x" }
+}
